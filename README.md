@@ -27,3 +27,9 @@ HUD caching can cause visual issues with other mods. The separate crosshair adds
 From the repository root, run `python build.py` with Python 3.9+, curl and JDK 21 on PATH. The resulting JAR is in `build/`. The build verifies SHA-256 hashes in `inputs.json`, remaps the Minecraft client locally to Fabric intermediary names, compiles the Java overrides in `fork/` and overlays those classes and metadata on the verified upstream Fabric release. Minecraft classes are excluded from the output.
 
 The unmodified upstream sources are in `upstream/`. See [NOTICE.txt](NOTICE.txt), [COPYING](COPYING) and [the original license](upstream/LICENSE).
+
+## In-game settings
+
+![General options in Minecraft 1.21.11](screenshots/general.png)
+
+![Separate Crosshair tab with Exordium Crosshair off](screenshots/crosshair.png)
