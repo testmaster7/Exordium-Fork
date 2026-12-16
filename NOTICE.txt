@@ -1,0 +1,7 @@
+Exordium Fork for Fabric 1.21.11. Fork made by testmaster7 on 2026-12-16.
+Based on Exordium 2.1.1 by tr7zw and katietheqt, https://github.com/tr7zw/Exordium/tree/2.1.1
+Changes include key binding, settings, metadata, translations and separate crosshair rendering.
+Distributed under GPL v3 (COPYING) as indicated by the original Fabric artifact.
+The upstream source tree also includes its LGPL v3 license, preserved as LICENSE.upstream.
+Bundled TRansition and TRender retain their original notices and terms.
+Source and build scripts: https://github.com/testmaster7/Exordium-Fork
