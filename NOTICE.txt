@@ -5,3 +5,4 @@ Distributed under GPL v3 (COPYING) as indicated by the original Fabric artifact.
 The upstream source tree also includes its LGPL v3 license, preserved as LICENSE.upstream.
 Bundled TRansition and TRender retain their original notices and terms.
 Source and build scripts: https://github.com/testmaster7/Exordium-Fork
+Fork.2 (2026-12-16) defers the whole Fabric crosshair group for HUD compatibility.

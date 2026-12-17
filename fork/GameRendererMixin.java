@@ -7,6 +7,8 @@ import com.mojang.blaze3d.buffers.GpuBufferSlice;
 import dev.tr7zw.exordium.CrosshairPass;
 import dev.tr7zw.exordium.ExordiumModBase;
 import net.minecraft.*;
+import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
+import net.fabricmc.fabric.impl.client.rendering.hud.HudElementRegistryImpl;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Final;
@@ -39,7 +41,8 @@ public abstract class GameRendererMixin {
         CrosshairPass.drawing = true;
         try {
             var graphics = new class_332(client, field_59966, 0, 0);
-            ((CrosshairInvoker)client.field_1705).exordiumFork$renderCrosshair(graphics, delta);
+            HudElementRegistryImpl.getRoot(VanillaHudElements.CROSSHAIR).render(graphics, delta,
+                ((CrosshairInvoker)client.field_1705)::exordiumFork$renderCrosshair);
             renderer.method_70890(fog);
         } finally {
             CrosshairPass.drawing = false;
