@@ -1,0 +1,22 @@
+{
+  "text.exordium.title": "Exordium Fork",
+  "text.exordium.tab.general_options": "一般設定",
+  "text.exordium.setting.global.enabled": "Exordiumを有効化",
+  "text.exordium.setting.global.enabled.tooltip": "UIと画面全体のバッファリングを切り替え",
+  "text.exordium.setting.global.fps": "UIのFPS",
+  "text.exordium.setting.global.fps.tooltip": "UIの最大フレームレート。",
+  "text.exordium.warning": "Exordium Fork の使用前に",
+  "text.exordium.warning_desc": "Exordium 2.1.1を使用しています。HUDキャッシュで表示が乱れる場合があります。Yで設定を開けます。問題はtestmaster7に報告してください。確認するとこの表示は消えます。",
+  "key.exordium.settings": "Exordium Fork 設定を開く",
+  "text.exordium.tab.crosshair": "照準",
+  "text.exordium.setting.crosshair": "Exordiumの照準",
+  "text.exordium.setting.crosshair.tooltip": "オフでは通常色で毎フレーム描画します。オンではHUDと共に保存するため照準が白くなる場合があります。",
+  "exordium_fork.ui.2097a2": "完了",
+  "exordium_fork.ui.5bd2837d": "Exordiumの照準：{}",
+  "exordium_fork.ui.6bb409a9": "UIのFPS：{}",
+  "exordium_fork.ui.89ce53b8": "Exordiumを有効化：{}",
+  "exordium_fork.ui.77b71114": "Exordium Fork 設定",
+  "exordium_fork.ui.9df": "オン",
+  "exordium_fork.ui.1314f": "オフ",
+  "exordium_fork.open": "Exordium Fork 設定を開く"
+}

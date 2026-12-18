@@ -64,7 +64,7 @@ public final class Port implements ClientModInitializer {{
             if(general.has("maxFps"))fps=Math.max(1,Math.min(360,general.get("maxFps").getAsInt()));
             if(config.has("cacheCrosshair"))cached=config.get("cacheCrosshair").getAsBoolean();
         }} catch(Exception e){{System.err.println("Exordium settings: "+e);}}
-        var key={helper}.{"registerKeyBinding" if old else "registerKeyMapping"}(new KeyMapping("Exordium Fork settings",{key},{cat}));
+        var key={helper}.{"registerKeyBinding" if old else "registerKeyMapping"}(new KeyMapping("exordium_fork.open",{key},{cat}));
         ClientTickEvents.END_CLIENT_TICK.register(mc->{{while(key.consumeClick())if(mc.player!=null && {screen}==null)
             mc.{"gui." if v>=102 else ""}setScreen(new OptionsScreen());}});
     }}
@@ -83,10 +83,10 @@ public final class Port implements ClientModInitializer {{
               .bounds(width/2-105,height/2-52+i*26,210,20).build());
         }}
         protected void init(){{
-            row(0,"Enable Exordium: "+(enabled?"ON":"OFF"),()->enabled=!enabled);
-            row(1,"UI Framerate: "+fps,()->fps=switch(fps){{case 10->20;case 20->30;case 30->45;case 45->60;case 60->90;case 90->120;case 120->144;default->10;}});
-            row(2,"Exordium Crosshair: "+(cached?"ON":"OFF"),()->cached=!cached);
-            addRenderableWidget(Button.builder(Component.literal("Done"),b->onClose()).bounds(width/2-105,height/2+32,210,20).build());
+            row(0,net.minecraft.locale.Language.getInstance().getOrDefault("exordium_fork.ui.89ce53b8","Enable Exordium: {{}}").replace("{{}}","")+(enabled?net.minecraft.locale.Language.getInstance().getOrDefault("exordium_fork.ui.9df","ON"):net.minecraft.locale.Language.getInstance().getOrDefault("exordium_fork.ui.1314f","OFF")),()->enabled=!enabled);
+            row(1,net.minecraft.locale.Language.getInstance().getOrDefault("exordium_fork.ui.6bb409a9","UI Framerate: {{}}").replace("{{}}","")+fps,()->fps=switch(fps){{case 10->20;case 20->30;case 30->45;case 45->60;case 60->90;case 90->120;case 120->144;default->10;}});
+            row(2,net.minecraft.locale.Language.getInstance().getOrDefault("exordium_fork.ui.5bd2837d","Exordium Crosshair: {{}}").replace("{{}}","")+(cached?net.minecraft.locale.Language.getInstance().getOrDefault("exordium_fork.ui.9df","ON"):net.minecraft.locale.Language.getInstance().getOrDefault("exordium_fork.ui.1314f","OFF")),()->cached=!cached);
+            addRenderableWidget(Button.builder(Component.literal(net.minecraft.locale.Language.getInstance().getOrDefault("exordium_fork.ui.2097a2","Done")),b->onClose()).bounds(width/2-105,height/2+32,210,20).build());
         }}
     }}
 }}
@@ -220,3 +220,5 @@ with zipfile.ZipFile('xinter.jar' if old else 'x.jar') as z, zipfile.ZipFile('ex
  out.writestr('fabric.mod.json',json.dumps(dict(schemaVersion=1,id='exordium',version='2.1.1-fork.2+'+g,name='Exordium Fork',authors=['testmaster7','tr7zw','katietheqt'],description='HUD cache and live crosshair. Press Y for settings. Made by testmaster7. https://discord.gg/1989xcpvp',license='GPL-3.0-only',environment='client',entrypoints={'client':['dev.tr7zw.exordium.port.Port']},mixins=['exordium.port.mixins.json'],depends={'minecraft':g,'java':'>=21' if old else '>=25','fabricloader':'>=0.20.1','fabric-api':'*'})))
  out.writestr('exordium.port.mixins.json',json.dumps({'required':True,'package':'dev.tr7zw.exordium.port.mixin','compatibilityLevel':'JAVA_21' if old else 'JAVA_25','client':sorted(p.stem for p in src.glob('*Mixin.java')),'injectors':{'defaultRequire':1}}))
  for n in ['NOTICE.txt','COPYING']:out.write(root/n,n)
+
+ for lang in (root/"upstream/src/main/resources/assets/exordium/lang").glob("*.json"):out.write(lang,"assets/exordium/lang/"+lang.name)

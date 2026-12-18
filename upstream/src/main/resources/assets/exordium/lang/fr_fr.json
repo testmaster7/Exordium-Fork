@@ -1,0 +1,22 @@
+{
+  "text.exordium.title": "Exordium Fork",
+  "text.exordium.tab.general_options": "Options générales",
+  "text.exordium.setting.global.enabled": "Activer Exordium",
+  "text.exordium.setting.global.enabled.tooltip": "Activer le tampon des menus et de l’interface",
+  "text.exordium.setting.global.fps": "IPS de l’interface",
+  "text.exordium.setting.global.fps.tooltip": "Fréquence maximale de l’interface.",
+  "text.exordium.warning": "Avant d’utiliser Exordium Fork",
+  "text.exordium.warning_desc": "Cette version utilise Exordium 2.1.1. Le cache du HUD peut causer des défauts visuels. Appuyez sur Y pour le régler. Signalez les bugs à testmaster7. Confirmez pour masquer ce message.",
+  "key.exordium.settings": "Options d’Exordium Fork",
+  "text.exordium.tab.crosshair": "Viseur",
+  "text.exordium.setting.crosshair": "Viseur Exordium",
+  "text.exordium.setting.crosshair.tooltip": "Désactivé, le viseur garde ses couleurs à chaque image. Activé, il est mis en cache avec le HUD et peut devenir blanc.",
+  "exordium_fork.ui.2097a2": "Terminé",
+  "exordium_fork.ui.5bd2837d": "Viseur Exordium : {}",
+  "exordium_fork.ui.6bb409a9": "IPS de l’interface : {}",
+  "exordium_fork.ui.89ce53b8": "Activer Exordium : {}",
+  "exordium_fork.ui.77b71114": "Réglages d’Exordium Fork",
+  "exordium_fork.ui.9df": "OUI",
+  "exordium_fork.ui.1314f": "NON",
+  "exordium_fork.open": "Options d’Exordium Fork"
+}

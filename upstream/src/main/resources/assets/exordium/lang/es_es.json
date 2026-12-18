@@ -1,0 +1,22 @@
+{
+  "text.exordium.title": "Exordium Fork",
+  "text.exordium.tab.general_options": "Opciones generales",
+  "text.exordium.setting.global.enabled": "Activar Exordium",
+  "text.exordium.setting.global.enabled.tooltip": "Activar o desactivar el búfer de interfaz y pantallas",
+  "text.exordium.setting.global.fps": "FPS de la interfaz",
+  "text.exordium.setting.global.fps.tooltip": "FPS máximos de la interfaz.",
+  "text.exordium.warning": "Antes de usar Exordium Fork",
+  "text.exordium.warning_desc": "Esta versión usa Exordium 2.1.1. La caché del HUD puede causar fallos visuales. Pulsa Y para configurarla. Informa a testmaster7 de los errores. Confirma para ocultar este aviso.",
+  "key.exordium.settings": "Abrir ajustes de Exordium Fork",
+  "text.exordium.tab.crosshair": "Mira",
+  "text.exordium.setting.crosshair": "Mira de Exordium",
+  "text.exordium.setting.crosshair.tooltip": "Desactivado, la mira se dibuja en cada fotograma con sus colores normales. Activado, se guarda con el HUD y puede volverse blanca.",
+  "exordium_fork.ui.2097a2": "Listo",
+  "exordium_fork.ui.5bd2837d": "Mira de Exordium: {}",
+  "exordium_fork.ui.6bb409a9": "FPS de interfaz: {}",
+  "exordium_fork.ui.89ce53b8": "Activar Exordium: {}",
+  "exordium_fork.ui.77b71114": "Opciones de Exordium Fork",
+  "exordium_fork.ui.9df": "SÍ",
+  "exordium_fork.ui.1314f": "NO",
+  "exordium_fork.open": "Abrir ajustes de Exordium Fork"
+}

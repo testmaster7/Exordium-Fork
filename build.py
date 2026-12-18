@@ -63,6 +63,8 @@ update("assets/exordium/lang/en_us.json", **{
     "text.exordium.setting.crosshair.tooltip":"OFF draws the Minecraft crosshair every frame with normal colors. ON caches it with the HUD and may turn it white.",
     "text.exordium.warning":"Before you use Exordium Fork",
     "text.exordium.warning_desc":"This fork uses Exordium 2.1.1. HUD caching can cause visual issues. Press Y to configure it. Report issues to testmaster7. Confirm to hide this message."})
+for lang in (root/"upstream/src/main/resources/assets/exordium/lang").glob("*.json"):
+    files["assets/exordium/lang/"+lang.name]=lang.read_bytes()
 for p in Path("classes").rglob("*.class"):
     files[p.relative_to("classes").as_posix()] = p.read_bytes()
 files["COPYING"] = (root/"COPYING").read_bytes()

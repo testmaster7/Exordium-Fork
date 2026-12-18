@@ -1,0 +1,22 @@
+{
+  "text.exordium.title": "Exordium Fork",
+  "text.exordium.tab.general_options": "Allgemeine Optionen",
+  "text.exordium.setting.global.enabled": "Exordium aktivieren",
+  "text.exordium.setting.global.enabled.tooltip": "Pufferung für Oberfläche und Menüs umschalten",
+  "text.exordium.setting.global.fps": "Menü-FPS",
+  "text.exordium.setting.global.fps.tooltip": "Maximale Bildrate der Oberfläche.",
+  "text.exordium.warning": "Vor dem Start von Exordium Fork",
+  "text.exordium.warning_desc": "Diese Version nutzt Exordium 2.1.1. Der HUD-Cache kann Grafikfehler verursachen. Y öffnet die Einstellungen. Melde Fehler an testmaster7. Bestätigen blendet diesen Hinweis aus.",
+  "key.exordium.settings": "Exordium Fork einstellen",
+  "text.exordium.tab.crosshair": "Fadenkreuz",
+  "text.exordium.setting.crosshair": "Exordium-Fadenkreuz",
+  "text.exordium.setting.crosshair.tooltip": "Aus zeichnet das Fadenkreuz in jedem Bild in den normalen Farben. An speichert es mit dem HUD und kann es weiß färben.",
+  "exordium_fork.ui.2097a2": "Fertig",
+  "exordium_fork.ui.5bd2837d": "Exordium-Fadenkreuz: {}",
+  "exordium_fork.ui.6bb409a9": "Menü-FPS: {}",
+  "exordium_fork.ui.89ce53b8": "Exordium aktivieren: {}",
+  "exordium_fork.ui.77b71114": "Exordium Fork einstellen",
+  "exordium_fork.ui.9df": "AN",
+  "exordium_fork.ui.1314f": "AUS",
+  "exordium_fork.open": "Exordium Fork einstellen"
+}
