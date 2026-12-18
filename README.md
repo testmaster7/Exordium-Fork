@@ -1,10 +1,13 @@
 # Exordium Fork
 
-[Download for Fabric 1.21.11](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.11.jar) · [Discord](https://discord.gg/1989xcpvp)
+## Fabric downloads
+
+Install one JAR for your Minecraft version with Fabric API. Remove the older copy first. Mod Menu is optional. Minecraft’s language setting selects English, Spanish, French, German or Japanese. English is the fallback.
+
+[26.4](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B26.4.jar) | [26.3](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B26.3.jar) | [26.2](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B26.2.jar) | [26.1.2](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B26.1.2.jar) | [26.1.1](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B26.1.1.jar) | [26.1](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B26.1.jar) | [1.21.11](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.11.jar) | [1.21.10](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.10.jar) | [1.21.9](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.9.jar) | [1.21.8](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.8.jar) | [1.21.7](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.7.jar) | [1.21.6](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.6.jar) | [1.21.5](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.5.jar) | [1.21.4](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.4.jar) | [1.21.3](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.3.jar) | [1.21.2](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.2.jar) | [1.21.1](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.1.jar) | [1.21](https://github.com/testmaster7/Exordium-Fork/releases/download/v2026.12.17/exordium-fork-2.1.1-fork.3%2B1.21.jar)
 
 Fork made by testmaster7. Based on [Exordium 2.1.1](https://github.com/tr7zw/Exordium/tree/2.1.1) by tr7zw and katietheqt.
 
-## Downloads for Fabric 1.21 through 26.4
 
 Press **Y** and set **Exordium Crosshair** to **OFF** for live crosshair rendering. Remove any original or older Exordium JAR first. The 1.21.11 build retains the two-tab interface. Other versions use compact controls for the same three settings.
 
@@ -12,7 +15,6 @@ Install one matching JAR with Fabric Loader 0.20.1 or newer and the matching Fab
 
 Checked with Fabric Loader at pre-launch. Visual testing with third-party elytra indicators is pending.
 
-[26.4](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B26.4.jar) · [26.3](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B26.3.jar) · [26.2](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B26.2.jar) · [26.1.2](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B26.1.2.jar) · [26.1.1](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B26.1.1.jar) · [26.1](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B26.1.jar) · [1.21.11](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.11.jar) · [1.21.10](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.10.jar) · [1.21.9](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.9.jar) · [1.21.8](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.8.jar) · [1.21.7](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.7.jar) · [1.21.6](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.6.jar) · [1.21.5](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.5.jar) · [1.21.4](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.4.jar) · [1.21.3](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.3.jar) · [1.21.2](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.2.jar) · [1.21.1](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.1.jar) · [1.21](https://github.com/testmaster7/Exordium-Fork/releases/download/v2.1.1-fork.2/exordium-fork-2.1.1-fork.2%2B1.21.jar)
 
 Made by testmaster7 · [Discord](https://discord.gg/1989xcpvp)
 
@@ -25,7 +27,6 @@ Made by testmaster7 · [Discord](https://discord.gg/1989xcpvp)
 ## Settings
 
 | Tab | Option | Default |
-| --- | --- | --- |
 | General Options | Enable Exordium | ON |
 | General Options | UI Framerate | 30 FPS |
 | Crosshair | Exordium Crosshair | OFF |
