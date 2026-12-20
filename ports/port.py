@@ -207,6 +207,7 @@ public abstract class HudMixin {{
     }}
 }}
 ''')
+shutil.copyfile(root/'ports/WalksyHudMixin.java',src/'WalksyHudMixin.java')
 def run(*a):subprocess.run(a,check=True)
 shutil.rmtree('xclasses',ignore_errors=True)
 run('javac','-proc:none','--release','21' if old else '25','-cp','named.jar:fapi.jar:lib/*','-d','xclasses',*src.glob('*.java'))
@@ -214,10 +215,10 @@ run('jar','cf','x.jar','-C','xclasses','.')
 if old:
  Path('xinter.jar').unlink(missing_ok=True)
  run('java','-jar','tr.jar','x.jar','xinter.jar','maps.tiny','named','intermediary','named.jar','fapi.jar')
-with zipfile.ZipFile('xinter.jar' if old else 'x.jar') as z, zipfile.ZipFile('exordium-fork-2.1.1-fork.2+'+g+'.jar','w',8) as out:
+with zipfile.ZipFile('xinter.jar' if old else 'x.jar') as z, zipfile.ZipFile('exordium-fork-2.1.1-fork.4+'+g+'.jar','w',8) as out:
  for n in z.namelist():
   if n.endswith('.class'):out.writestr(n,z.read(n))
- out.writestr('fabric.mod.json',json.dumps(dict(schemaVersion=1,id='exordium',version='2.1.1-fork.2+'+g,name='Exordium Fork',authors=['testmaster7','tr7zw','katietheqt'],description='HUD cache and live crosshair. Press Y for settings. Made by testmaster7. https://discord.gg/1989xcpvp',license='GPL-3.0-only',environment='client',entrypoints={'client':['dev.tr7zw.exordium.port.Port']},mixins=['exordium.port.mixins.json'],depends={'minecraft':g,'java':'>=21' if old else '>=25','fabricloader':'>=0.20.1','fabric-api':'*'})))
+ out.writestr('fabric.mod.json',json.dumps(dict(schemaVersion=1,id='exordium',version='2.1.1-fork.4+'+g,name='Exordium Fork',authors=['testmaster7','deiwoh7','tr7zw','katietheqt'],description='HUD cache and live crosshair. Press Y for settings. made by testmaster7 & deiwoh7. https://discord.gg/1989xcpvp',license='GPL-3.0-only',environment='client',entrypoints={'client':['dev.tr7zw.exordium.port.Port']},mixins=['exordium.port.mixins.json'],depends={'minecraft':g,'java':'>=21' if old else '>=25','fabricloader':'>=0.20.1','fabric-api':'*'})))
  out.writestr('exordium.port.mixins.json',json.dumps({'required':True,'package':'dev.tr7zw.exordium.port.mixin','compatibilityLevel':'JAVA_21' if old else 'JAVA_25','client':sorted(p.stem for p in src.glob('*Mixin.java')),'injectors':{'defaultRequire':1}}))
  for n in ['NOTICE.txt','COPYING']:out.write(root/n,n)
 

@@ -47,13 +47,13 @@ def update(name, /, **fields):
     files[name] = json.dumps(data, indent=2).encode()
 
 meta = json.loads(files["fabric.mod.json"])
-update("fabric.mod.json", name="Exordium Fork", version="2.1.1-fork.2+1.21.11",
-       authors=["testmaster7", *meta["authors"]],
-       description="Fork made by testmaster7. Press Y for HUD caching and an independent crosshair toggle. https://discord.gg/1989xcpvp • Original Exordium by tr7zw and katietheqt.",
+update("fabric.mod.json", name="Exordium Fork", version="2.1.1-fork.4+1.21.11",
+       authors=["testmaster7", "deiwoh7", *meta["authors"]],
+       description="Fork made by testmaster7 & deiwoh7. Press Y for HUD caching and an independent crosshair toggle. https://discord.gg/1989xcpvp • Original Exordium by tr7zw and katietheqt.",
        contact=dict(homepage=repo, sources=repo, issues=repo+"/issues", discord="https://discord.gg/1989xcpvp"),
        depends={"minecraft":"1.21.11", "fabric-api":"*", "fabricloader":">=0.18.4", "java":">=21"})
 mixins = json.loads(files["exordium.mixins.json"])
-update("exordium.mixins.json", client=mixins["client"]+["CrosshairInvoker","GameRendererMixin","LiveLayerMixin"],
+update("exordium.mixins.json", client=mixins["client"]+["CrosshairInvoker","GameRendererMixin","LiveLayerMixin","WalksyHudMixin"],
        compatibilityLevel="JAVA_21")
 update("assets/exordium/lang/en_us.json", **{
     "text.exordium.title":"Exordium Fork",
@@ -70,7 +70,7 @@ for p in Path("classes").rglob("*.class"):
 files["COPYING"] = (root/"COPYING").read_bytes()
 files["LICENSE.upstream"] = (root/"upstream/LICENSE").read_bytes()
 files["NOTICE.txt"] = (root/"NOTICE.txt").read_bytes()
-out = Path("exordium-fork-2.1.1-fork.2+1.21.11.jar")
+out = Path("exordium-fork-2.1.1-fork.4+1.21.11.jar")
 with zipfile.ZipFile(out,"w") as z:
     for name,data in sorted(files.items()):
         z.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED)
